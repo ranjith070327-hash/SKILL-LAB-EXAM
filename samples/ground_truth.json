@@ -1,0 +1,653 @@
+[
+  {
+    "id": "SAMPLE-01",
+    "title": "Cloud Infrastructure Hosting",
+    "category": "VALID",
+    "layout_style": "modern",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-01.pdf",
+    "file_url": "/api/samples/SAMPLE-01/file",
+    "raw_text": "Stratos Cloud Technologies Pvt Ltd\n42 Outer Ring Road, Bellandur, Bengaluru 560103, India\n--------------------------------------------------\nINVOICE\nInvoice Number: SCT-2026-0104\nInvoice Date: 2026-01-12\nDue Date: 2026-02-11\nPayment Terms: Net 30\nCurrency: INR\n\nBill To:\nMeridian FinTech Labs\n18 MG Road, Indiranagar, Bengaluru 560038, India\n\nLine Items:\n- Managed Kubernetes Cluster (Production) | Qty: 2 | Unit Price: INR 12500.00 | Amount: INR 25000.00\n- NVMe Block Storage (2 TB) | Qty: 4 | Unit Price: INR 2250.00 | Amount: INR 9000.00\n- Outbound CDN Data Transfer (5 TB) | Qty: 1 | Unit Price: INR 4500.00 | Amount: INR 4500.00\n\nSubtotal: INR 38500.00\nTax: INR 6930.00\nDiscount: -INR 1500.00\nGrand Total: INR 43930.00",
+    "ground_truth": {
+      "vendor_name": "Stratos Cloud Technologies Pvt Ltd",
+      "vendor_address": "42 Outer Ring Road, Bellandur, Bengaluru 560103, India",
+      "invoice_number": "SCT-2026-0104",
+      "invoice_date": "2026-01-12",
+      "due_date": "2026-02-11",
+      "currency": "INR",
+      "customer_name": "Meridian FinTech Labs",
+      "customer_address": "18 MG Road, Indiranagar, Bengaluru 560038, India",
+      "line_items": [
+        {
+          "description": "Managed Kubernetes Cluster (Production)",
+          "quantity": 2,
+          "unit_price": 12500,
+          "amount": 25000,
+          "confidence": 1
+        },
+        {
+          "description": "NVMe Block Storage (2 TB)",
+          "quantity": 4,
+          "unit_price": 2250,
+          "amount": 9000,
+          "confidence": 1
+        },
+        {
+          "description": "Outbound CDN Data Transfer (5 TB)",
+          "quantity": 1,
+          "unit_price": 4500,
+          "amount": 4500,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 38500,
+      "tax": 6930,
+      "discount": 1500,
+      "total": 43930,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-02",
+    "title": "Enterprise SaaS License",
+    "category": "VALID",
+    "layout_style": "classic",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-02.pdf",
+    "file_url": "/api/samples/SAMPLE-02/file",
+    "raw_text": "Northstar Analytics Inc.\n548 Market Street, Suite 41200, San Francisco, CA 94104, USA\n--------------------------------------------------\nINVOICE\nInvoice Number: NSA-88421\nInvoice Date: 2026-01-18\nDue Date: 2026-02-17\nPayment Terms: Net 30\nCurrency: USD\n\nBill To:\nHarborview Logistics Corp\n900 Third Avenue, Floor 14, New York, NY 10022, USA\n\nLine Items:\n- Annual Enterprise Seat License | Qty: 15 | Unit Price: $120.00 | Amount: $1800.00\n- SSO & Audit Log Security Add-on | Qty: 1 | Unit Price: $350.00 | Amount: $350.00\n\nSubtotal: $2150.00\nTax: $193.50\nGrand Total: $2343.50",
+    "ground_truth": {
+      "vendor_name": "Northstar Analytics Inc.",
+      "vendor_address": "548 Market Street, Suite 41200, San Francisco, CA 94104, USA",
+      "invoice_number": "NSA-88421",
+      "invoice_date": "2026-01-18",
+      "due_date": "2026-02-17",
+      "currency": "USD",
+      "customer_name": "Harborview Logistics Corp",
+      "customer_address": "900 Third Avenue, Floor 14, New York, NY 10022, USA",
+      "line_items": [
+        {
+          "description": "Annual Enterprise Seat License",
+          "quantity": 15,
+          "unit_price": 120,
+          "amount": 1800,
+          "confidence": 1
+        },
+        {
+          "description": "SSO & Audit Log Security Add-on",
+          "quantity": 1,
+          "unit_price": 350,
+          "amount": 350,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 2150,
+      "tax": 193.5,
+      "discount": 0,
+      "total": 2343.5,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-03",
+    "title": "GST Tax Invoice — Office Hardware",
+    "category": "VALID",
+    "layout_style": "gst",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-03.pdf",
+    "file_url": "/api/samples/SAMPLE-03/file",
+    "raw_text": "Kaveri Digital Systems LLP\n109 Anna Salai, Teynampet, Chennai 600018, Tamil Nadu\n--------------------------------------------------\nINVOICE\nInvoice Number: KDS/25-26/0482\nInvoice Date: 2026-01-24\nDue Date: 2026-02-08\nPayment Terms: Net 15\nCurrency: INR\n\nBill To:\nApex Engineering College\n75 Sardar Patel Road, Guindy, Chennai 600025, Tamil Nadu\n\nLine Items:\n- 27-inch 4K IPS Monitor (USB-C) | Qty: 5 | Unit Price: INR 28000.00 | Amount: INR 140000.00\n- Mechanical Wireless Keyboard | Qty: 5 | Unit Price: INR 4200.00 | Amount: INR 21000.00\n- Ergonomic Aluminium Monitor Arm | Qty: 5 | Unit Price: INR 3600.00 | Amount: INR 18000.00\n\nSubtotal: INR 179000.00\nTax: INR 32220.00\nDiscount: -INR 4000.00\nGrand Total: INR 207220.00",
+    "ground_truth": {
+      "vendor_name": "Kaveri Digital Systems LLP",
+      "vendor_address": "109 Anna Salai, Teynampet, Chennai 600018, Tamil Nadu",
+      "invoice_number": "KDS/25-26/0482",
+      "invoice_date": "2026-01-24",
+      "due_date": "2026-02-08",
+      "currency": "INR",
+      "customer_name": "Apex Engineering College",
+      "customer_address": "75 Sardar Patel Road, Guindy, Chennai 600025, Tamil Nadu",
+      "line_items": [
+        {
+          "description": "27-inch 4K IPS Monitor (USB-C)",
+          "quantity": 5,
+          "unit_price": 28000,
+          "amount": 140000,
+          "confidence": 1
+        },
+        {
+          "description": "Mechanical Wireless Keyboard",
+          "quantity": 5,
+          "unit_price": 4200,
+          "amount": 21000,
+          "confidence": 1
+        },
+        {
+          "description": "Ergonomic Aluminium Monitor Arm",
+          "quantity": 5,
+          "unit_price": 3600,
+          "amount": 18000,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 179000,
+      "tax": 32220,
+      "discount": 4000,
+      "total": 207220,
+      "payment_terms": "Net 15",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-04",
+    "title": "UI/UX Design Consulting Retainer",
+    "category": "VALID",
+    "layout_style": "minimal",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-04.pdf",
+    "file_url": "/api/samples/SAMPLE-04/file",
+    "raw_text": "Atelier Forma Studio GmbH\nTorstrasse 114, 10119 Berlin, Germany\n--------------------------------------------------\nINVOICE\nInvoice Number: AF-2026-019\nInvoice Date: 2026-02-01\nDue Date: 2026-02-15\nPayment Terms: Net 14\nCurrency: EUR\n\nBill To:\nNordic Mobility AB\nSveavagen 44, 111 34 Stockholm, Sweden\n\nLine Items:\n- Design System Component Architecture (Hours) | Qty: 24 | Unit Price: EUR 135.00 | Amount: EUR 3240.00\n- Usability Testing & Synthesis Workshop | Qty: 8 | Unit Price: EUR 150.00 | Amount: EUR 1200.00\n\nSubtotal: EUR 4440.00\nTax: EUR 843.60\nDiscount: -EUR 240.00\nGrand Total: EUR 5043.60",
+    "ground_truth": {
+      "vendor_name": "Atelier Forma Studio GmbH",
+      "vendor_address": "Torstrasse 114, 10119 Berlin, Germany",
+      "invoice_number": "AF-2026-019",
+      "invoice_date": "2026-02-01",
+      "due_date": "2026-02-15",
+      "currency": "EUR",
+      "customer_name": "Nordic Mobility AB",
+      "customer_address": "Sveavagen 44, 111 34 Stockholm, Sweden",
+      "line_items": [
+        {
+          "description": "Design System Component Architecture (Hours)",
+          "quantity": 24,
+          "unit_price": 135,
+          "amount": 3240,
+          "confidence": 1
+        },
+        {
+          "description": "Usability Testing & Synthesis Workshop",
+          "quantity": 8,
+          "unit_price": 150,
+          "amount": 1200,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 4440,
+      "tax": 843.6,
+      "discount": 240,
+      "total": 5043.6,
+      "payment_terms": "Net 14",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-05",
+    "title": "Corporate Catering & Event Supply",
+    "category": "VALID",
+    "layout_style": "ledger",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-05.pdf",
+    "file_url": "/api/samples/SAMPLE-05/file",
+    "raw_text": "Saffron Table Hospitality\n214 Linking Road, Bandra West, Mumbai 400050, India\n--------------------------------------------------\nINVOICE\nInvoice Number: STH-9021\nInvoice Date: 2026-02-05\nDue Date: 2026-02-12\nPayment Terms: Due in 7 days\nCurrency: INR\n\nBill To:\nCrestline Ventures Pvt Ltd\nBKC Tower C, Bandra East, Mumbai 400051, India\n\nLine Items:\n- Executive Working Lunch Buffet (Per Guest) | Qty: 40 | Unit Price: INR 650.00 | Amount: INR 26000.00\n- Artisanal Coffee & Tea Service Station | Qty: 2 | Unit Price: INR 3500.00 | Amount: INR 7000.00\n\nSubtotal: INR 33000.00\nTax: INR 1650.00\nGrand Total: INR 34650.00",
+    "ground_truth": {
+      "vendor_name": "Saffron Table Hospitality",
+      "vendor_address": "214 Linking Road, Bandra West, Mumbai 400050, India",
+      "invoice_number": "STH-9021",
+      "invoice_date": "2026-02-05",
+      "due_date": "2026-02-12",
+      "currency": "INR",
+      "customer_name": "Crestline Ventures Pvt Ltd",
+      "customer_address": "BKC Tower C, Bandra East, Mumbai 400051, India",
+      "line_items": [
+        {
+          "description": "Executive Working Lunch Buffet (Per Guest)",
+          "quantity": 40,
+          "unit_price": 650,
+          "amount": 26000,
+          "confidence": 1
+        },
+        {
+          "description": "Artisanal Coffee & Tea Service Station",
+          "quantity": 2,
+          "unit_price": 3500,
+          "amount": 7000,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 33000,
+      "tax": 1650,
+      "discount": 0,
+      "total": 34650,
+      "payment_terms": "Due in 7 days",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-06",
+    "title": "Freight & Express Logistics",
+    "category": "VALID",
+    "layout_style": "classic",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-06.pdf",
+    "file_url": "/api/samples/SAMPLE-06/file",
+    "raw_text": "BlueLine Freight & Cargo Ltd\nUnit 8, Heathrow Logistics Park, London TW6 3PF, UK\n--------------------------------------------------\nINVOICE\nInvoice Number: BLF-77402\nInvoice Date: 2026-02-10\nDue Date: 2026-03-12\nPayment Terms: Net 30\nCurrency: GBP\n\nBill To:\nThames Precision Instruments\n27 Clerkenwell Road, London EC1M 5RN, UK\n\nLine Items:\n- Air Freight Express Pallet (London to Frankfurt) | Qty: 3 | Unit Price: GBP 410.00 | Amount: GBP 1230.00\n- Customs Brokerage & Documentation Fee | Qty: 1 | Unit Price: GBP 185.00 | Amount: GBP 185.00\n- Transit Cargo Insurance | Qty: 1 | Unit Price: GBP 95.00 | Amount: GBP 95.00\n\nSubtotal: GBP 1510.00\nTax: GBP 302.00\nDiscount: -GBP 50.00\nGrand Total: GBP 1762.00",
+    "ground_truth": {
+      "vendor_name": "BlueLine Freight & Cargo Ltd",
+      "vendor_address": "Unit 8, Heathrow Logistics Park, London TW6 3PF, UK",
+      "invoice_number": "BLF-77402",
+      "invoice_date": "2026-02-10",
+      "due_date": "2026-03-12",
+      "currency": "GBP",
+      "customer_name": "Thames Precision Instruments",
+      "customer_address": "27 Clerkenwell Road, London EC1M 5RN, UK",
+      "line_items": [
+        {
+          "description": "Air Freight Express Pallet (London to Frankfurt)",
+          "quantity": 3,
+          "unit_price": 410,
+          "amount": 1230,
+          "confidence": 1
+        },
+        {
+          "description": "Customs Brokerage & Documentation Fee",
+          "quantity": 1,
+          "unit_price": 185,
+          "amount": 185,
+          "confidence": 1
+        },
+        {
+          "description": "Transit Cargo Insurance",
+          "quantity": 1,
+          "unit_price": 95,
+          "amount": 95,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 1510,
+      "tax": 302,
+      "discount": 50,
+      "total": 1762,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-07",
+    "title": "Cybersecurity Penetration Test",
+    "category": "VALID",
+    "layout_style": "modern",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-07.pdf",
+    "file_url": "/api/samples/SAMPLE-07/file",
+    "raw_text": "Sentinel Shield Security LLC\n1200 Congress Ave, Suite 500, Austin, TX 78701, USA\n--------------------------------------------------\nINVOICE\nInvoice Number: SSS-2026-311\nInvoice Date: 2026-02-14\nDue Date: 2026-03-16\nPayment Terms: Net 30\nCurrency: USD\n\nBill To:\nVanguard Health Systems\n450 Lexington Ave, New York, NY 10017, USA\n\nLine Items:\n- External Web Application Penetration Test | Qty: 1 | Unit Price: $6800.00 | Amount: $6800.00\n- API Authentication & OWASP Audit | Qty: 1 | Unit Price: $3200.00 | Amount: $3200.00\n- Remediation Verification Re-Test | Qty: 1 | Unit Price: $1200.00 | Amount: $1200.00\n\nSubtotal: $11200.00\nTax: $924.00\nDiscount: -$500.00\nGrand Total: $11624.00",
+    "ground_truth": {
+      "vendor_name": "Sentinel Shield Security LLC",
+      "vendor_address": "1200 Congress Ave, Suite 500, Austin, TX 78701, USA",
+      "invoice_number": "SSS-2026-311",
+      "invoice_date": "2026-02-14",
+      "due_date": "2026-03-16",
+      "currency": "USD",
+      "customer_name": "Vanguard Health Systems",
+      "customer_address": "450 Lexington Ave, New York, NY 10017, USA",
+      "line_items": [
+        {
+          "description": "External Web Application Penetration Test",
+          "quantity": 1,
+          "unit_price": 6800,
+          "amount": 6800,
+          "confidence": 1
+        },
+        {
+          "description": "API Authentication & OWASP Audit",
+          "quantity": 1,
+          "unit_price": 3200,
+          "amount": 3200,
+          "confidence": 1
+        },
+        {
+          "description": "Remediation Verification Re-Test",
+          "quantity": 1,
+          "unit_price": 1200,
+          "amount": 1200,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 11200,
+      "tax": 924,
+      "discount": 500,
+      "total": 11624,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-08",
+    "title": "Stationery & Print Collateral",
+    "category": "VALID",
+    "layout_style": "gst",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-08.pdf",
+    "file_url": "/api/samples/SAMPLE-08/file",
+    "raw_text": "Deccan Paper & Print Works\n14 Banjara Hills Road No. 2, Hyderabad 500034, India\n--------------------------------------------------\nINVOICE\nInvoice Number: DPW-2026-091\nInvoice Date: 2026-02-19\nDue Date: 2026-03-06\nPayment Terms: Net 15\nCurrency: INR\n\nBill To:\nOrion EdTech Academy\n88 HITEC City Main Road, Hyderabad 500081, India\n\nLine Items:\n- Hardbound Exam Project Dossiers (A4) | Qty: 25 | Unit Price: INR 320.00 | Amount: INR 8000.00\n- Matte Laminated Presentation Folders | Qty: 100 | Unit Price: INR 45.00 | Amount: INR 4500.00\n\nSubtotal: INR 12500.00\nTax: INR 1500.00\nGrand Total: INR 14000.00",
+    "ground_truth": {
+      "vendor_name": "Deccan Paper & Print Works",
+      "vendor_address": "14 Banjara Hills Road No. 2, Hyderabad 500034, India",
+      "invoice_number": "DPW-2026-091",
+      "invoice_date": "2026-02-19",
+      "due_date": "2026-03-06",
+      "currency": "INR",
+      "customer_name": "Orion EdTech Academy",
+      "customer_address": "88 HITEC City Main Road, Hyderabad 500081, India",
+      "line_items": [
+        {
+          "description": "Hardbound Exam Project Dossiers (A4)",
+          "quantity": 25,
+          "unit_price": 320,
+          "amount": 8000,
+          "confidence": 1
+        },
+        {
+          "description": "Matte Laminated Presentation Folders",
+          "quantity": 100,
+          "unit_price": 45,
+          "amount": 4500,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 12500,
+      "tax": 1500,
+      "discount": 0,
+      "total": 14000,
+      "payment_terms": "Net 15",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-09",
+    "title": "Legal & IP Trademark Filing",
+    "category": "VALID",
+    "layout_style": "minimal",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-09.pdf",
+    "file_url": "/api/samples/SAMPLE-09/file",
+    "raw_text": "Chambers & Verma Advocates\n302 Connaught Place, Inner Circle, New Delhi 110001, India\n--------------------------------------------------\nINVOICE\nInvoice Number: CVA-26-508\nInvoice Date: 2026-02-22\nDue Date: 2026-03-24\nPayment Terms: Net 30\nCurrency: INR\n\nBill To:\nSolaris CleanTech Pvt Ltd\nCyber Hub Tower 9A, Gurugram 122002, India\n\nLine Items:\n- Trademark Clearance Search & Opinion | Qty: 2 | Unit Price: INR 7500.00 | Amount: INR 15000.00\n- Class 9 & Class 42 Application Filing | Qty: 2 | Unit Price: INR 9000.00 | Amount: INR 18000.00\n\nSubtotal: INR 33000.00\nTax: INR 5940.00\nDiscount: -INR 1000.00\nGrand Total: INR 37940.00",
+    "ground_truth": {
+      "vendor_name": "Chambers & Verma Advocates",
+      "vendor_address": "302 Connaught Place, Inner Circle, New Delhi 110001, India",
+      "invoice_number": "CVA-26-508",
+      "invoice_date": "2026-02-22",
+      "due_date": "2026-03-24",
+      "currency": "INR",
+      "customer_name": "Solaris CleanTech Pvt Ltd",
+      "customer_address": "Cyber Hub Tower 9A, Gurugram 122002, India",
+      "line_items": [
+        {
+          "description": "Trademark Clearance Search & Opinion",
+          "quantity": 2,
+          "unit_price": 7500,
+          "amount": 15000,
+          "confidence": 1
+        },
+        {
+          "description": "Class 9 & Class 42 Application Filing",
+          "quantity": 2,
+          "unit_price": 9000,
+          "amount": 18000,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 33000,
+      "tax": 5940,
+      "discount": 1000,
+      "total": 37940,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-10",
+    "title": "Laboratory Equipment Calibration",
+    "category": "VALID",
+    "layout_style": "ledger",
+    "expected_error_summary": null,
+    "filename": "SAMPLE-10.pdf",
+    "file_url": "/api/samples/SAMPLE-10/file",
+    "raw_text": "Helios Metrology Labs\n620 Industrial Parkway, Pune 411019, India\n--------------------------------------------------\nINVOICE\nInvoice Number: HML-4410\nInvoice Date: 2026-03-01\nDue Date: 2026-03-31\nPayment Terms: Net 30\nCurrency: INR\n\nBill To:\nDeccan Robotics Research\n45 Hinjewadi Phase 2, Pune 411057, India\n\nLine Items:\n- Digital Oscilloscope ISO Calibration | Qty: 3 | Unit Price: INR 4200.00 | Amount: INR 12600.00\n- Precision Thermal Chamber Verification | Qty: 1 | Unit Price: INR 8400.00 | Amount: INR 8400.00\n\nSubtotal: INR 21000.00\nTax: INR 3780.00\nGrand Total: INR 24780.00",
+    "ground_truth": {
+      "vendor_name": "Helios Metrology Labs",
+      "vendor_address": "620 Industrial Parkway, Pune 411019, India",
+      "invoice_number": "HML-4410",
+      "invoice_date": "2026-03-01",
+      "due_date": "2026-03-31",
+      "currency": "INR",
+      "customer_name": "Deccan Robotics Research",
+      "customer_address": "45 Hinjewadi Phase 2, Pune 411057, India",
+      "line_items": [
+        {
+          "description": "Digital Oscilloscope ISO Calibration",
+          "quantity": 3,
+          "unit_price": 4200,
+          "amount": 12600,
+          "confidence": 1
+        },
+        {
+          "description": "Precision Thermal Chamber Verification",
+          "quantity": 1,
+          "unit_price": 8400,
+          "amount": 8400,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 21000,
+      "tax": 3780,
+      "discount": 0,
+      "total": 24780,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-11",
+    "title": "ERROR: Grand Total Mismatch (₹1.50 Overcharge)",
+    "category": "ERROR",
+    "layout_style": "modern",
+    "expected_error_summary": "Grand total mismatch: Subtotal ₹55.00 + Tax ₹5.50 = Expected ₹60.50, but invoice reports ₹62.00 (difference ₹1.50).",
+    "filename": "SAMPLE-11.pdf",
+    "file_url": "/api/samples/SAMPLE-11/file",
+    "raw_text": "GreenLeaf Cafe & Roasters\n12 Church Street, Bengaluru 560001, India\n--------------------------------------------------\nINVOICE\nInvoice Number: GLC-2026-118\nInvoice Date: 2026-03-03\nDue Date: 2026-03-03\nPayment Terms: Due on Receipt\nCurrency: INR\n\nBill To:\nWalk-in Corporate Account\nBengaluru, India\n\nLine Items:\n- Filter Coffee Cup | Qty: 2 | Unit Price: INR 15.00 | Amount: INR 30.00\n- Sourdough Croissant | Qty: 1 | Unit Price: INR 25.00 | Amount: INR 25.00\n\nSubtotal: INR 55.00\nTax: INR 5.50\nGrand Total: INR 62.00",
+    "ground_truth": {
+      "vendor_name": "GreenLeaf Cafe & Roasters",
+      "vendor_address": "12 Church Street, Bengaluru 560001, India",
+      "invoice_number": "GLC-2026-118",
+      "invoice_date": "2026-03-03",
+      "due_date": "2026-03-03",
+      "currency": "INR",
+      "customer_name": "Walk-in Corporate Account",
+      "customer_address": "Bengaluru, India",
+      "line_items": [
+        {
+          "description": "Filter Coffee Cup",
+          "quantity": 2,
+          "unit_price": 15,
+          "amount": 30,
+          "confidence": 1
+        },
+        {
+          "description": "Sourdough Croissant",
+          "quantity": 1,
+          "unit_price": 25,
+          "amount": 25,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 55,
+      "tax": 5.5,
+      "discount": 0,
+      "total": 62,
+      "payment_terms": "Due on Receipt",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-12",
+    "title": "ERROR: Incorrect Subtotal Calculation",
+    "category": "ERROR",
+    "layout_style": "classic",
+    "expected_error_summary": "Subtotal mismatch: Line items sum to $1,450.00, but invoice prints subtotal $1,300.00 (off by $150.00).",
+    "filename": "SAMPLE-12.pdf",
+    "file_url": "/api/samples/SAMPLE-12/file",
+    "raw_text": "Summit IT Hardware Supply\n890 Tech Center Drive, San Jose, CA 95110, USA\n--------------------------------------------------\nINVOICE\nInvoice Number: SIT-5509\nInvoice Date: 2026-03-05\nDue Date: 2026-04-04\nPayment Terms: Net 30\nCurrency: USD\n\nBill To:\nRedwood Data Systems\n210 Mission St, San Francisco, CA 94105, USA\n\nLine Items:\n- Managed 24-Port Gigabit Switch | Qty: 2 | Unit Price: $450.00 | Amount: $900.00\n- Cat6A Shielded Patch Cable Pack (25x) | Qty: 5 | Unit Price: $110.00 | Amount: $550.00\n\nSubtotal: $1300.00\nTax: $130.00\nGrand Total: $1430.00",
+    "ground_truth": {
+      "vendor_name": "Summit IT Hardware Supply",
+      "vendor_address": "890 Tech Center Drive, San Jose, CA 95110, USA",
+      "invoice_number": "SIT-5509",
+      "invoice_date": "2026-03-05",
+      "due_date": "2026-04-04",
+      "currency": "USD",
+      "customer_name": "Redwood Data Systems",
+      "customer_address": "210 Mission St, San Francisco, CA 94105, USA",
+      "line_items": [
+        {
+          "description": "Managed 24-Port Gigabit Switch",
+          "quantity": 2,
+          "unit_price": 450,
+          "amount": 900,
+          "confidence": 1
+        },
+        {
+          "description": "Cat6A Shielded Patch Cable Pack (25x)",
+          "quantity": 5,
+          "unit_price": 110,
+          "amount": 550,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 1300,
+      "tax": 130,
+      "discount": 0,
+      "total": 1430,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-13",
+    "title": "ERROR: Missing Tax Line & Unreconciled Total",
+    "category": "ERROR",
+    "layout_style": "gst",
+    "expected_error_summary": "Missing tax value (null) while grand total ₹11,800.00 exceeds subtotal ₹10,000.00 by ₹1,800.00.",
+    "filename": "SAMPLE-13.pdf",
+    "file_url": "/api/samples/SAMPLE-13/file",
+    "raw_text": "Pinnacle Electrical Supplies\n77 Commercial Street, Pune 411001, India\n--------------------------------------------------\nINVOICE\nInvoice Number: PES-2026-774\nInvoice Date: 2026-03-07\nDue Date: 2026-03-22\nPayment Terms: Net 15\nCurrency: INR\n\nBill To:\nNova Manufacturing Unit\nPlot 19, MIDC Bhosari, Pune 411026, India\n\nLine Items:\n- Industrial Surge Protection Module | Qty: 4 | Unit Price: INR 2500.00 | Amount: INR 10000.00\n\nSubtotal: INR 10000.00\nGrand Total: INR 11800.00",
+    "ground_truth": {
+      "vendor_name": "Pinnacle Electrical Supplies",
+      "vendor_address": "77 Commercial Street, Pune 411001, India",
+      "invoice_number": "PES-2026-774",
+      "invoice_date": "2026-03-07",
+      "due_date": "2026-03-22",
+      "currency": "INR",
+      "customer_name": "Nova Manufacturing Unit",
+      "customer_address": "Plot 19, MIDC Bhosari, Pune 411026, India",
+      "line_items": [
+        {
+          "description": "Industrial Surge Protection Module",
+          "quantity": 4,
+          "unit_price": 2500,
+          "amount": 10000,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 10000,
+      "tax": null,
+      "discount": 0,
+      "total": 11800,
+      "payment_terms": "Net 15",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-14",
+    "title": "ERROR: Due Date Earlier Than Invoice Date",
+    "category": "ERROR",
+    "layout_style": "minimal",
+    "expected_error_summary": "Date anomaly: Due date (2026-02-01) is earlier than invoice date (2026-03-10).",
+    "filename": "SAMPLE-14.pdf",
+    "file_url": "/api/samples/SAMPLE-14/file",
+    "raw_text": "Cobalt Media Production\n150 Fleet Street, London EC4A 2DQ, UK\n--------------------------------------------------\nINVOICE\nInvoice Number: CMP-9920\nInvoice Date: 2026-03-10\nDue Date: 2026-02-01\nPayment Terms: Net 15\nCurrency: GBP\n\nBill To:\nBeacon EdTech Ltd\n40 Bloomsbury Way, London WC1A 2SE, UK\n\nLine Items:\n- Product Demo Video Editing (4K Master) | Qty: 1 | Unit Price: GBP 1200.00 | Amount: GBP 1200.00\n- Voiceover Studio Mastering | Qty: 2 | Unit Price: GBP 200.00 | Amount: GBP 400.00\n\nSubtotal: GBP 1600.00\nTax: GBP 320.00\nGrand Total: GBP 1920.00",
+    "ground_truth": {
+      "vendor_name": "Cobalt Media Production",
+      "vendor_address": "150 Fleet Street, London EC4A 2DQ, UK",
+      "invoice_number": "CMP-9920",
+      "invoice_date": "2026-03-10",
+      "due_date": "2026-02-01",
+      "currency": "GBP",
+      "customer_name": "Beacon EdTech Ltd",
+      "customer_address": "40 Bloomsbury Way, London WC1A 2SE, UK",
+      "line_items": [
+        {
+          "description": "Product Demo Video Editing (4K Master)",
+          "quantity": 1,
+          "unit_price": 1200,
+          "amount": 1200,
+          "confidence": 1
+        },
+        {
+          "description": "Voiceover Studio Mastering",
+          "quantity": 2,
+          "unit_price": 200,
+          "amount": 400,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 1600,
+      "tax": 320,
+      "discount": 0,
+      "total": 1920,
+      "payment_terms": "Net 15",
+      "field_confidence": {}
+    }
+  },
+  {
+    "id": "SAMPLE-15",
+    "title": "ERROR: Missing Invoice Number & Line-Item Math Error",
+    "category": "ERROR",
+    "layout_style": "ledger",
+    "expected_error_summary": "Missing required invoice_number (null) and line item 1 reports 3 × $250.00 = $800.00 instead of $750.00.",
+    "filename": "SAMPLE-15.pdf",
+    "file_url": "/api/samples/SAMPLE-15/file",
+    "raw_text": "Vertex Cloud Advisory\n300 Park Avenue, New York, NY 10022, USA\n--------------------------------------------------\nINVOICE\nInvoice Number: [NOT PROVIDED]\nInvoice Date: 2026-03-12\nDue Date: 2026-04-11\nPayment Terms: Net 30\nCurrency: USD\n\nBill To:\nSilverline Retail Group\n800 Boylston St, Boston, MA 02199, USA\n\nLine Items:\n- Cloud FinOps Architecture Review (Hours) | Qty: 3 | Unit Price: $250.00 | Amount: $800.00\n- Executive Cost Report Delivery | Qty: 1 | Unit Price: $400.00 | Amount: $400.00\n\nSubtotal: $1200.00\nTax: $96.00\nGrand Total: $1296.00",
+    "ground_truth": {
+      "vendor_name": "Vertex Cloud Advisory",
+      "vendor_address": "300 Park Avenue, New York, NY 10022, USA",
+      "invoice_number": null,
+      "invoice_date": "2026-03-12",
+      "due_date": "2026-04-11",
+      "currency": "USD",
+      "customer_name": "Silverline Retail Group",
+      "customer_address": "800 Boylston St, Boston, MA 02199, USA",
+      "line_items": [
+        {
+          "description": "Cloud FinOps Architecture Review (Hours)",
+          "quantity": 3,
+          "unit_price": 250,
+          "amount": 800,
+          "confidence": 1
+        },
+        {
+          "description": "Executive Cost Report Delivery",
+          "quantity": 1,
+          "unit_price": 400,
+          "amount": 400,
+          "confidence": 1
+        }
+      ],
+      "subtotal": 1200,
+      "tax": 96,
+      "discount": 0,
+      "total": 1296,
+      "payment_terms": "Net 30",
+      "field_confidence": {}
+    }
+  }
+]

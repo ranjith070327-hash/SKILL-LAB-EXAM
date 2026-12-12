@@ -1,0 +1,6 @@
+{
+  "name": "InvoiceIQ",
+  "description": "AI-powered invoice and receipt data extraction, rule-based financial validation, side-by-side review, and analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

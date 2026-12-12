@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: invoiceiq-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --app-dir backend --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: https://your-vercel-app.vercel.app
+      - key: ROUNDING_TOLERANCE
+        value: "0.01"
+      - key: MAX_UPLOAD_MB
+        value: "10"
